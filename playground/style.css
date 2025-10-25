@@ -1,0 +1,54 @@
+body {
+  font-family: sans-serif;
+  background: #f7f8fc;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 2rem;
+}
+
+/* Carousel styles */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  width: 80%;
+  margin: 2rem auto;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  min-width: 100%;
+  height: 200px;
+  background: #cce;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  border-radius: 1rem;
+}
+
+.carousel-prev, .carousel-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  padding: 0.5rem 1rem;
+}
+
+.carousel-prev { left: 0.5rem; }
+.carousel-next { right: 0.5rem; }
+
+/* Bubble area */
+.floating-bubbles {
+  position: relative;
+  height: 300px;
+  background: linear-gradient(to bottom right, #e0f0ff, #fff);
+  overflow: hidden;
+  border-radius: 1rem;
+}
